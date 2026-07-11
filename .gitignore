@@ -5,6 +5,7 @@
 node_modules
 demo/node_modules
 demo/dist
+dist
 optilink-lab-dashboard.png
 
 # builds
